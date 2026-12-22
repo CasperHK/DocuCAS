@@ -2,6 +2,8 @@
 
 > **DocuCAS** — A content-addressable document management & compliance workflow platform built on **Grit Framework** (`Go` + `React`), with first-class support for developing, uploading, and sandboxing **custom Web Components**.
 
+![README Banner](./assets/readme-banner.jpeg)
+
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Stack](https://img.shields.io/badge/stack-Grit%20%7C%20Go%20%7C%20React-00ADD8.svg)]()
 
